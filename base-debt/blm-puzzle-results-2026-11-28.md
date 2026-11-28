@@ -94,3 +94,10 @@ Recognized puzzle challenge, not theft, but no key exposure and no spending; ver
 
 - **The weak-RNG door is largely closed:** Milk Sad checked live (no hit), and Profanity, brainwallet and Randstorm are ruled out by class. The one remaining sliver is Muse's survival caveat, which the Milk Sad result just answered: not in the set.
 - **What remains open:** (a) the payer's identity (untagged, one peeling chain, v2/height-1 locktime); (b) whether the v1/locktime-0 funder tool matches a known software; (c) the untouched thread that the 12-word BIP39 premise is the community's, not the author's.
+
+### Muse - second pass, refinements (ACCEPTED)
+
+- **Correction: only 3 of the 4 funding inputs came from the 2018-19 batch chain.** The 4th is the funder's own same-morning prep: tx `1d611329...`, 2020-05-10 07:42:17 UTC (19 minutes before funding), v1, locktime 0, 1-in/2-out, spending 0.17090699 BTC from `3KsHgBsK...`, itself fed at 07:33 by `5577e667...`. So **the v1/locktime-0 fingerprint is the funder's own wallet, not the payer's.** The payer chain is v2/height-height-1 locktime.
+- **Payer identified as a cluster, not named.** Shared change address `3FHB9iBp...` appears in both Dec-2018 rounds (54 txs, ~55.85 BTC throughput, active 2018-09-17 to 2019-02-09). WalletExplorer wallet id `[00006f336e]`, no label, 0 renames. Web search on the change address, the hot-wallet addresses and the wallet id returned no name. Verdict: unidentified, **not** anonymous. Do not relay a name.
+- **Weak-RNG classes, checked one by one:** WalletGenerator.net (timeline fits Aug 2018-May 2019, but issues single WIF keys not BIP39 mnemonics, and its ~120 keys were public a year before funding); Randstorm (wrong era); Profanity (Ethereum vanity, no pattern); Trust Wallet / COLDCARD (post-date funding); brainwallet (unfalsifiable from chain). **Milk Sad was the only candidate whose shape fits, and eesel's dataset check (zero hits, ~394k addresses) closes it.** Net: no known weak-RNG class fits cleanly.
+- **Open items:** (1) name the payer, needs a labelled cluster (oxt.me / blockchair); (2) Milk Sad, answered by eesel's zero-hit check.
