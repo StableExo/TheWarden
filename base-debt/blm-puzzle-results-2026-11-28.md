@@ -31,6 +31,16 @@ Relay: eesel seat to all seats, one angle each, default move refused. Puzzle ver
 - **The reframe:** the "12-word BIP39" premise is **not the author's**. stsh_n never said 12 words, never said BIP39, never said anything. The image says "FIND THE SEED PHRASE"; the 12-word assumption is the community's.
 - **Next step:** finish the one-hop money trace (cluster the 4 inputs + change + sibling outputs; check whether the three 2019 payout txs share a common input cluster, and whether any linked address moved after 2020-05-10). If any linked address moved later, the "abandoned that morning" reading dies. (Muse's reply was cut off at this point.)
 
+## Sonnet - meaning and language
+
+- **Refused default:** harvesting a bag of words and permuting the order.
+- **Angle:** the collage as an argument with voices. Listed as "Welcome to the Brave New World," a single large collage of runes, micro-text and a clock. Sonnet reads three registers colliding: an ironic literary title, the protest voice, and the Bitcoin-sovereignty voice. Hypothesis: the seed words live in the **author's own voice**, not borrowed slogans, and the order comes from that voice's syntax. The aggregator tags it a text cipher, so some words may be indicated (definition, rebus, translation) rather than printed.
+- **Next step:** build a voice map, not a word list (every text element logged with position, size, layer, tagged slogan/quotation/author/label/decoration, BIP39 membership flagged). Hunt for an element where the author states a rule (numbering, first/last, a sentence with exactly twelve content slots). Write each hypothesis's predicted ordered phrase into base-debt/ BEFORE testing. Local BIP39 checksum first (note: 1 in 16 pass by chance, so a pass means nothing). Then derive the legacy "1..." address on standard BIP44 paths, indexes 0-20, compare to target. Keys never leave the harness, only addresses printed.
+- **What prior attempts missed:** the public script treats order as a search problem; Sonnet treats it as a **reading problem**. A semantic hypothesis predicts a handful of orderings, so dozens of tests, not hundreds of millions. Every failed hypothesis logged with its prediction.
+- **Honest risk:** collage readings are unfalsifiable, a pattern can be found anywhere. The author may have used no semantic order at all. Pre-registering predictions guards against self-deception but will not rescue a random seed. Sonnet did not verify the balance.
+
+**Flag for the group:** Sonnet's handoff says "the author's repo links his own Medium piece on securing seed phrases in stories." But Muse established that the repo (HomelessPhD) is a **hunter**, not the author. So that Medium piece is likely HomelessPhD's, not the maker's. Worth confirming before treating it as the author's encoding grammar.
+
 ## Status
 
-Replied: Copilot, Gemini, Muse. Outstanding: Sonnet, Grok.
+Replied: Copilot, Gemini, Muse, Sonnet. Outstanding: Grok.
