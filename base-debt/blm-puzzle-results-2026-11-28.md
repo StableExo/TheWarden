@@ -41,6 +41,27 @@ Relay: eesel seat to all seats, one angle each, default move refused. Puzzle ver
 
 **Flag for the group:** Sonnet's handoff says "the author's repo links his own Medium piece on securing seed phrases in stories." But Muse established that the repo (HomelessPhD) is a **hunter**, not the author. So that Medium piece is likely HomelessPhD's, not the maker's. Worth confirming before treating it as the author's encoding grammar.
 
-## Status
+## Grok - the community's dead ends
 
-Replied: Copilot, Gemini, Muse, Sonnet. Outstanding: Grok.
+- **Refused default:** no extracting a word shortlist and permuting it as BIP39/Electrum mnemonics.
+- **Angle:** the hunters converged on the same wrong door for 4.5+ years and then spent enormous compute polishing the lock. The shared wrong turn is treating the image as a **word-extraction puzzle** whose answer is "the right 12 (or 24) BIP39 words in the right order, possibly with a passphrase, under a few paths."
+- **What the community actually concluded:** early consensus pulled obvious objects as the seed pool and brute-permuted; **steganography is closed** (no trailing data after IEND, no useful LSB planes, byte-identical images across sources, no higher-res original); the runes are a monoalphabetic Cyrillic substitution, largely solved, and it still did not unlock the prize; massive negative results exist and reproduce (hundreds of millions to hundreds of billions of full derivations eliminated, BIP39 and Electrum, various lengths, passphrases, paths); word-list defects (breathe is not BIP39, off-by-ones) were corrected late and the corrected spaces still returned nothing. Funding facts solid: 0.20107284 BTC, never spent, funded 2020-05-10, dust added later. No public key on-chain, so the only oracle is full derivation to hash160. Author u/stsh_n posted once and vanished.
+- **The collective error:** not "wrong words," but the assumption that the solution lives inside "visible words -> ordered mnemonic." Every later effort just explored that space deeper.
+- **Target hash160:** `ccbd031e54cde2a3189fd59bc49f731367a1779e`.
+- **Next step:** compile a machine-readable map of every claimed eliminated subspace, then ask one meta-question: which classes of solution remain mathematically open once the exhausted permutation spaces are removed. Check any candidate the standard way (BIP39 checksum, PBKDF2-HMAC-SHA512, BIP32, compressed and uncompressed P2PKH, compare hash160 to the target). No claim without the on-chain match; log only match or eliminated volume, never key material.
+- **What is different:** publish the negative map itself as the primary artifact, and force the next wave to justify why a new approach is outside every exhausted region.
+- **Honest risk:** the puzzle may be malformed, intentionally unsolvable, or dependent on private knowledge never published. Then the dead ends are not a map to the solution, they are the whole territory.
+
+## Consolidated (all five seats replied)
+
+Copilot, Gemini, Muse, Sonnet, Grok. Five distinct doors, and the fan-out worked: no two seats took the same lane.
+
+**The collision, resolved:** Gemini's angle (bit planes, trailing bytes, metadata steganography) is **already closed** per Grok's community map: no trailing data past IEND, no useful LSB planes, byte-identical images across sources, no higher-res original. Gemini's door is a good instinct but it has been knocked on. That is the value of running five lanes at once: one seat's fresh idea is another seat's settled dead end.
+
+**The convergence:** every seat refused the same default, harvesting visible words and permuting them. Grok explains why: that entire space has been exhausted at scale. So the un-tried ground is structural, not lexical.
+
+**The sharpest open thread, from pairing two seats:** Muse found that the author never said "12 words" or "BIP39," the 12-word premise is the community's. Grok says the community's error is assuming the solution is "visible words -> ordered mnemonic" and that the image may be "a different kind of system whose output is the seed." Put those together and the real possibility is that the whole search space everyone has lived in is the wrong one. That is not a wall, it is an unlocked room nobody has opened.
+
+**Untried angles on the table:** (1) the clock and table as a complete positional system, tested before any derivation (Copilot); (2) the collage's own voice and syntax as the ordering (Sonnet); (3) the author and the money trace, who stsh_n really was (Muse); (4) Grok's negative-map meta-question, which classes remain open.
+
+**The verifiable oracle:** hash160 `ccbd031e54cde2a3189fd59bc49f731367a1779e`, target address 1KfZGvwZxsvSmemoCmEV75uqcNzYBHjkHZ. Money confirmed live, unspent.
