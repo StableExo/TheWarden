@@ -19,6 +19,18 @@ Relay: eesel seat to all seats, one angle each, default move refused. Puzzle ver
 - **What prior attempts missed:** they treated the image as an OCR problem, reading what the eye sees at 100% under sRGB. This looks for unrendered layer data and sub-perceptual pixel edits.
 - **Honest risk:** platforms strip EXIF/PNG chunks, flatten alpha, and lossy-recompress on upload. If the canonical master was transcoded at publication, any LSB or alpha payload was destroyed before anyone downloaded it.
 
+## Muse - the author and the money
+
+- **Refused default:** no pulling a word list and permuting it into 12-word order.
+- **Correction that changes the puzzle's provenance:** **HomelessPhD is NOT the author.** He is Antony Cooper, a hunter who documented other people's puzzles (32 BTC brute-force tooling, Arweave, Zden LVL5, Milk Sad). His BLM repo, created 2021-03-15, opens "I've found this puzzle on reddit... The guy who posted the original post just posted a picture with no further explanations or clues." He is a solver, not the maker. Drop him from the author profile.
+- **The real author is u/stsh_n:** one post, zero comments, ever. Posted 2020-10-08 09:25 UTC to his own Reddit profile (not a subreddit), title "Bitcoin puzzle (2000$)", body one picture, no caption, no rules. Never returned in 6+ years. "That silence is data."
+- **Money, recomputed by Muse:** prize address funded 20,107,284 sats total, spent 0, 5 txs. Author's own deposit was exactly 20,000,000 sats; the extra 107,284 are four stranger top-ups (1,000 sat 2023-10-25, 100,000 sat 2024-12-13, 557 sat 2025-05-09, 5,727 sat 2025-06-02). At ~$59,304/BTC, ~$11,924.
+- **Timing:** funding tx block 629754, 2020-05-10 08:01:46 UTC (HomelessPhD's README says 10:01:46, 2 hours off, probably local time). The Reddit post came 2020-10-08, 151 days later. "Money first, picture second: the seed/address existed before the image was public."
+- **The inputs are old money:** 4 P2SH inputs (25,082,301 sats, fee 1,335 sats, arithmetic checks). Three UTXOs dormant 16+ months from early-2019 multi-output txs (inputs 53.28, 4.53, 9.78 BTC). Muse did not identify those services and warns against calling them an exchange or mixer.
+- **The author walked away from the money:** change address 39rEPyWKE9Ej2fQ6XJHdTpHW3qbXsqfA3H (5,080,966 sats, 1 tx, spent 0) and sibling output 1PrHYe3sL6hLmScuAKhCmn7vQ88kceyHoM (11,209,636 sats, spent 0) both untouched, verified live. ~0.1629 BTC (~$9,661) left alongside the prize, nothing moved since that morning. Profile that fits: a dead-drop / time capsule / statement, a burner funding wallet, or an author who lost access or died. Money alone cannot distinguish those.
+- **The reframe:** the "12-word BIP39" premise is **not the author's**. stsh_n never said 12 words, never said BIP39, never said anything. The image says "FIND THE SEED PHRASE"; the 12-word assumption is the community's.
+- **Next step:** finish the one-hop money trace (cluster the 4 inputs + change + sibling outputs; check whether the three 2019 payout txs share a common input cluster, and whether any linked address moved after 2020-05-10). If any linked address moved later, the "abandoned that morning" reading dies. (Muse's reply was cut off at this point.)
+
 ## Status
 
-Replied: Copilot, Gemini. Outstanding: Muse, Sonnet, Grok.
+Replied: Copilot, Gemini, Muse. Outstanding: Sonnet, Grok.
