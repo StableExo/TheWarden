@@ -65,3 +65,32 @@ Copilot, Gemini, Muse, Sonnet, Grok. Five distinct doors, and the fan-out worked
 **Untried angles on the table:** (1) the clock and table as a complete positional system, tested before any derivation (Copilot); (2) the collage's own voice and syntax as the ordering (Sonnet); (3) the author and the money trace, who stsh_n really was (Muse); (4) Grok's negative-map meta-question, which classes remain open.
 
 **The verifiable oracle:** hash160 `ccbd031e54cde2a3189fd59bc49f731367a1779e`, target address 1KfZGvwZxsvSmemoCmEV75uqcNzYBHjkHZ. Money confirmed live, unspent.
+
+## Round 2 - field narrowing (2026-11-28)
+
+### Eesel - Milk Sad cross-check (DONE)
+
+Downloaded all 42 published Milk Sad Bitcoin weak-address files (per flawed-generator pattern) and grepped them: **~394,057 address lines scanned, ZERO hits** for the prize address and all six funder/author addresses. So the prize is **not** in Milk Sad's published weak-wallet set. Milk Sad was the top weak-RNG candidate; this closes it, subject to their set being complete for the relevant derivation path and address type.
+
+### Muse - two corrections to eesel's read (ACCEPTED) + weak-RNG verdicts
+
+- **Correction A: not "batch payouts."** The 1-in/38-62-out txs are **peeling chains with large change**: source A's top output is **95.9%** of value returning to the chain, source B's is **97.3%**. Not disbursements to dozens of users. Eesel's "service-style batch payout" label was wrong for A and B.
+- **Correction B: one chain pattern, not three payers, payer unidentified.** The source-chain txs are **v2, locktime = block height − 1** (Bitcoin Core anti-fee-sniping). The funding tx is **v1, locktime 0**. So the payer's tool is NOT the funder's tool. "Old-style wallet" is two wallets.
+- **Weak-RNG by class:** Profanity NO (Ethereum vanity, no seed phrase, no exposed pubkey); brainwallet NO (would be swept in seconds, yet 6.5 years unspent); Randstorm NO (2011-2015, too early); **Milk Sad = only live candidate, unproven**, with a survival problem: the 2023 sweep should have taken it if it were a `bx seed` key.
+- **Muse's test:** run the Milk Sad `bx seed` harness against hash160 only, generation time bounded before 2020-05-10.
+
+### Gemini - software fingerprinting
+
+- **v1 / locktime 0 in 2020** = custom or legacy signing code, old forks, hardware/air-gapped pipelines, or backend payout engines that hardcode version 1 (Bitcoin Core moved to v2 + anti-fee-sniping locktime in 2016).
+- **P2SH-only inputs and change** = nested segwit (P2SH-P2WPKH) or multisig, not migrated to native bech32.
+- **1-in / N-out** = automated payout batcher.
+- **Further narrowing checks:** scriptSig/witness shape (P2SH-P2WPKH = 22-byte redeemScript + 2-item witness; multisig = m-of-n redeemScript + multiple sigs), input/output ordering (BIP69?), RBF signalling (sequence 0xffffffff vs lower), fee rate.
+
+### Copilot - stance
+
+Recognized puzzle challenge, not theft, but no key exposure and no spending; verify derived addresses against hash160 only. For any RNG hypothesis it wants: a specific wallet/service, its key-generation implementation, a verifiable defect; plus challenge linkage; testability; chain check. Its line: the on-chain format alone is **too weak to justify a key-search program**; it is strongest as a provenance lead.
+
+### Where the field stands now
+
+- **The weak-RNG door is largely closed:** Milk Sad checked live (no hit), and Profanity, brainwallet and Randstorm are ruled out by class. The one remaining sliver is Muse's survival caveat, which the Milk Sad result just answered: not in the set.
+- **What remains open:** (a) the payer's identity (untagged, one peeling chain, v2/height-1 locktime); (b) whether the v1/locktime-0 funder tool matches a known software; (c) the untouched thread that the 12-word BIP39 premise is the community's, not the author's.
